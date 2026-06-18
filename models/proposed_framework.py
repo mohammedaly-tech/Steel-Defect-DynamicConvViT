@@ -1,0 +1,1 @@
+# Full framework assembly template
